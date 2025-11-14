@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESKOBAR ELEPHANTS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Pushing Limits: Custom CSS for Layered Text Shadow */
+        .layered-text {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+            text-shadow: 
+                -4px -4px 0 #FF00FF, /* Electric Magenta */
+                4px 4px 0 #00FFFF,   /* Electric Cyan */
+                8px 8px 0 #FF6347;   /* Tomato Red */
+        }
+
+        /* Neobrutalist Button: Pushing Limits with 3D effect */
+        .neo-button {
+            border: 4px solid #000;
+            box-shadow: 8px 8px 0 #000;
+            transition: transform 0.1s, box-shadow 0.1s;
+        }
+
+        .neo-button:active {
+            transform: translate(8px, 8px);
+            box-shadow: 0 0 0 #000;
+        }
+
+        /* Scroll Animation (Simple Opacity/Transform) */
+        .animate-on-scroll {
+            opacity: 0;
+            transform: translateY(50px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+
+        .animate-on-scroll.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Enforce a default system font for true Brutalism/Performance */
+        body {
+            font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+        }
+
+    </style>
+</head>
+<body class="bg-[#F0EAD6] min-h-screen text-gray-900 border-8 border-black">
+
+    <header class="sticky top-0 z-20 bg-[#FFD700] border-b-4 border-black p-4 md:p-6 flex justify-between items-center">
+        <h1 class="text-3xl font-black tracking-tighter">ESKOBAR ELEPHANTS</h1>
+        <nav class="hidden md:flex space-x-6">
+            <a href="#about" class="text-xl font-bold hover:underline underline-offset-8 decoration-4 decoration-black transition-all">MANIFESTO</a>
+            <a href="#members" class="text-xl font-bold hover:underline underline-offset-8 decoration-4 decoration-black transition-all">THE HERD</a>
+            <a href="#contact" class="text-xl font-bold hover:underline underline-offset-8 decoration-4 decoration-black transition-all">COMMISSION</a>
+        </nav>
+        <button class="md:hidden text-2xl font-extrabold neo-button bg-white px-3 py-1">☰</button>
+    </header>
+
+    <section id="hero" class="h-[80vh] md:h-[90vh] flex items-center justify-center p-4 bg-[#00FFFF] border-b-4 border-black">
+        <div class="text-center">
+            <h2 class="layered-text text-6xl sm:text-8xl md:text-[12rem] lg:text-[18rem] font-extrabold leading-none text-black">
+                WE ARE<br>
+                THE HERD
+            </h2>
+            <p class="mt-8 text-xl sm:text-2xl font-bold bg-black text-white p-2 inline-block border-2 border-white">
+                THE COLLECTIVE. THE CHAOS. THE CREATORS.
+            </p>
+        </div>
+    </section>
+
+    <section id="about" class="py-16 md:py-24 p-4 bg-[#FF00FF] border-b-4 border-black">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-start">
+            
+            <div class="border-4 border-black p-6 bg-white shadow-[12px_12px_0_#000000] animate-on-scroll">
+                <h3 class="text-5xl font-black mb-4 border-b-4 border-black pb-2 text-red-600">MANIFESTO_01:</h3>
+                <p class="text-xl font-mono leading-relaxed">
+                    **DISRUPTION IS OUR LOVE LANGUAGE.** We reject the velvet curtain and the muted palette. Our work is a high-voltage wire—touch it, and you'll feel the jolt. If it's comfortable, it's wrong. If it's predictable, it's discarded.
+                </p>
+                <div class="mt-4 text-sm font-bold text-right bg-black text-yellow-300 p-1 inline-block">STATUS: E-R-R-O-R</div>
+            </div>
+
+            <div class="border-4 border-black p-6 bg-yellow-300 shadow-[-12px_12px_0_#000000] animate-on-scroll">
+                <h3 class="text-5xl font-black mb-4 border-b-4 border-black pb-2 text-purple-800">MANIFESTO_02:</h3>
+                <p class="text-xl font-mono leading-relaxed">
+                    **THE ELEPHANT IS IN THE ROOM AND IT'S WEARING SUNGLASSES.** We are not subtle. We are loud. We are the unapologetic weight of truth delivered with the finesse of a wrecking ball. Our friendship is the catalyst; our output is the explosion.
+                </p>
+                <a href="#" class="mt-6 inline-block neo-button bg-[#FF6347] text-black font-extrabold px-6 py-2 text-2xl">
+                    JOIN THE STAMPEDE
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="members" class="py-16 md:py-24 p-4 bg-[#F0EAD6] border-b-4 border-black">
+        <h3 class="text-6xl font-black text-center mb-12 uppercase layered-text text-black">THE HERD (404 ERROR)</h3>
+        
+        <div class="max-w-7xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            
+            <div class="border-4 border-black bg-[#FFD700] p-6 animate-on-scroll">
+                <div class="w-full h-48 bg-gray-400 border-4 border-black mb-4 flex items-center justify-center text-lg font-bold overflow-hidden">
+                    <img src="assets/Abhishek.jpg" alt="Abhishek" class="w-full h-full object-cover">
+                </div>
+                <h4 class="text-3xl font-extrabold uppercase mb-1">ABHISHEK "THE TUSK"</h4>
+                <p class="text-lg font-mono border-t-2 border-black pt-2">
+                    **ROLE:** Lead Noise Generator<br>
+                    **STATUS:** Currently Disrupting<br>
+                    **DEPARTMENTS:** Cybernetics, Abstract Vandalism
+                </p>
+            </div>
+
+            <div class="border-4 border-black bg-[#00FFFF] p-6 animate-on-scroll" data-delay="100">
+                <div class="w-full h-48 bg-gray-400 border-4 border-black mb-4 flex items-center justify-center text-lg font-bold overflow-hidden">
+                    <img src="assets/nancy.png" alt="Nancy" class="w-full h-full object-cover">
+                </div>
+                <h4 class="text-3xl font-extrabold uppercase mb-1">NANCY "THE TRUNK"</h4>
+                <p class="text-lg font-mono border-t-2 border-black pt-2">
+                    **ROLE:** Emotional Data Miner<br>
+                    **STATUS:** System Overload<br>
+                    **DEPARTMENTS:** Chaos Theory, Post-Irony
+                </p>
+            </div>
+
+            <div class="border-4 border-black bg-[#FF00FF] p-6 animate-on-scroll" data-delay="200">
+                <div class="w-full h-48 bg-gray-400 border-4 border-black mb-4 flex items-center justify-center text-lg font-bold overflow-hidden">
+                    <img src="assets/Deepak.jpg" alt="Deepak" class="w-full h-full object-cover">
+                </div>
+                <h4 class="text-3xl font-extrabold uppercase mb-1">DEEPAK "THE STAMPEDE"</h4>
+                <p class="text-lg font-mono border-t-2 border-black pt-2">
+                    **ROLE:** Chief Executive Officer of Bad Ideas<br>
+                    **STATUS:** Operational/Dangerous<br>
+                    **DEPARTMENTS:** Low-Fidelity Art, Public Service Announcements
+                </p>
+            </div>
+
+            <div class="border-4 border-black bg-[#FF6347] p-6 animate-on-scroll" data-delay="300">
+                <div class="w-full h-48 bg-gray-400 border-4 border-black mb-4 flex items-center justify-center text-lg font-bold overflow-hidden">
+                    <img src="assets/anuj.png" alt="Anuj" class="w-full h-full object-cover">
+                </div>
+                <h4 class="text-3xl font-extrabold uppercase mb-1">ANUJ "THE IVORY"</h4>
+                <p class="text-lg font-mono border-t-2 border-black pt-2">
+                    **ROLE:** Architect of the Void<br>
+                    **STATUS:** Currently Invisible<br>
+                    **DEPARTMENTS:** Existential Dread, Pixel Dumping
+                </p>
+            </div>
+
+            <div class="border-4 border-black bg-[#00FFFF] p-6 animate-on-scroll" data-delay="400">
+                <div class="w-full h-48 bg-gray-400 border-4 border-black mb-4 flex items-center justify-center text-lg font-bold overflow-hidden">
+                    <img src="assets/renu.jpg" alt="Renu" class="w-full h-full object-cover">
+                </div>
+                <h4 class="text-3xl font-extrabold uppercase mb-1">RENU "THE ECHO"</h4>
+                <p class="text-lg font-mono border-t-2 border-black pt-2">
+                    **ROLE:** Sound Architect & Resonance Master<br>
+                    **STATUS:** Frequency Locked<br>
+                    **DEPARTMENTS:** Sonic Design, Digital Alchemy
+                </p>
+            </div>
+
+            <div class="border-4 border-black bg-[#FFD700] p-6 animate-on-scroll" data-delay="500">
+                <div class="w-full h-48 bg-gray-400 border-4 border-black mb-4 flex items-center justify-center text-lg font-bold overflow-hidden">
+                    <img src="assets/rashi.jpeg" alt="Rashi" class="w-full h-full object-cover">
+                </div>
+                <h4 class="text-3xl font-extrabold uppercase mb-1">RASHI "THE FORCE"</h4>
+                <p class="text-lg font-mono border-t-2 border-black pt-2">
+                    **ROLE:** Movement Manifesto Engineer<br>
+                    **STATUS:** In Full Stride<br>
+                    **DEPARTMENTS:** Kinetic Expression, Momentum Control
+                </p>
+            </div>
+
+            <div class="border-4 border-black bg-[#FF00FF] p-6 animate-on-scroll" data-delay="600">
+                <div class="w-full h-48 bg-gray-400 border-4 border-black mb-4 flex items-center justify-center text-lg font-bold overflow-hidden">
+                    <img src="assets/sushil.jpg" alt="Sushil" class="w-full h-full object-cover">
+                </div>
+                <h4 class="text-3xl font-extrabold uppercase mb-1">SUSHIL "THE GLITCH"</h4>
+                <p class="text-lg font-mono border-t-2 border-black pt-2">
+                    **ROLE:** Digital Distortion Specialist<br>
+                    **STATUS:** Fragmenting Reality<br>
+                    **DEPARTMENTS:** Code Corruption, Pixel Manipulation
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="py-16 md:py-24 p-4 bg-black text-[#00FFFF] border-b-4 border-white">
+        <div class="max-w-4xl mx-auto">
+            <h3 class="text-7xl font-black text-center mb-12 uppercase layered-text text-white">COMMISSION US / DO NOT</h3>
+            
+            <form class="space-y-6 border-4 border-[#00FFFF] p-8 bg-gray-900 animate-on-scroll">
+                
+                <div>
+                    <label for="name" class="block text-xl font-bold mb-1">USER_ID:</label>
+                    <input type="text" id="name" class="w-full bg-black text-[#FFD700] border-4 border-[#00FFFF] p-3 text-lg font-mono placeholder-[#FFD700]/50 focus:outline-none focus:ring-2 focus:ring-[#FF00FF]" placeholder="YOUR ALIAS / PROJECT NAME">
+                </div>
+
+                <div>
+                    <label for="query" class="block text-xl font-bold mb-1">PROJECT_BRIEF:</label>
+                    <textarea id="query" rows="5" class="w-full bg-black text-[#FFD700] border-4 border-[#00FFFF] p-3 text-lg font-mono placeholder-[#FFD700]/50 focus:outline-none focus:ring-2 focus:ring-[#FF00FF]" placeholder="DESCRIBE THE CHAOS YOU WISH US TO CREATE..."></textarea>
+                </div>
+
+                <div class="flex justify-end">
+                    <button type="submit" class="neo-button bg-[#FF6347] text-black font-extrabold px-8 py-4 text-2xl transition-all duration-100 hover:bg-[#FFD700]">
+                        <span class="block">SEND CORRUPTED DATA &gt;&gt;</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <footer class="p-4 md:p-6 bg-[#FFD700] border-t-4 border-black text-center">
+        <p class="text-xl font-black">
+            © 2025 ESKOBAR ELEPHANTS. ALL RIGHTS RESERVED. (BUT WE DON'T CARE IF YOU COPY IT)
+        </p>
+    </footer>
+
+
+    <script>
+        // Pushing Limits: Intersection Observer for Scroll Animations
+        document.addEventListener("DOMContentLoaded", function() {
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const target = entry.target;
+                        const delay = parseInt(target.getAttribute('data-delay') || '0');
+                        setTimeout(() => {
+                            target.classList.add('is-visible');
+                            observer.unobserve(target); // Stop observing after it becomes visible
+                        }, delay);
+                    }
+                });
+            }, {
+                rootMargin: '0px',
+                threshold: 0.1 // Triggers when 10% of the element is visible
+            });
+
+            document.querySelectorAll('.animate-on-scroll').forEach(element => {
+                observer.observe(element);
+            });
+        });
+    </script>
+</body>
+</html>
